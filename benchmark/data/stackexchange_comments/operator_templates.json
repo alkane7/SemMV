@@ -1,0 +1,324 @@
+{
+  "schema_version": 2,
+  "catalog_id": "independent_filters_20_full_v1_20261028_stackexchange_comments",
+  "dataset_id": "stackexchange_ai_3k_comments_f07_f28_full_v4",
+  "semantic_atoms": [
+    {
+      "id": "A",
+      "family_id": "SE_FILTER_QUESTION_INTENT",
+      "name": "explanation_request",
+      "description": "The question requests a definition, a conceptual or mathematical explanation (including a proof or derivation), or an explanation of why a subject-matter phenomenon occurs."
+    },
+    {
+      "id": "B",
+      "family_id": "SE_FILTER_QUESTION_INTENT",
+      "name": "operational_or_diagnostic_request",
+      "description": "The question requests procedural steps, an implementation or configuration choice, a method or benchmark choice for a specified task, or diagnostic actions for an identified subject-matter problem."
+    },
+    {
+      "id": "C",
+      "family_id": "SE_FILTER_ANSWER_CONTENT",
+      "name": "actionable_guidance",
+      "description": "The answer itself recommends or supplies a specific action, implementation or configuration choice, or code step for a subject-matter task or problem."
+    },
+    {
+      "id": "D",
+      "family_id": "SE_FILTER_ANSWER_CONTENT",
+      "name": "explanatory_content",
+      "description": "The answer provides a definition, conceptual or mathematical explanation, or proposed causal account of its subject matter."
+    },
+    {
+      "id": "E",
+      "family_id": "SE_FILTER_COMMENT_FUNCTION",
+      "name": "clarification_request",
+      "description": "The comment asks another participant to supply or clarify substantive information needed to understand, assess, or reproduce a post. Requests for specified additional technical differences or an indirect request to add missing technical content can qualify; a question mark or a request for code is unnecessary."
+    },
+    {
+      "id": "F",
+      "family_id": "SE_FILTER_COMMENT_FUNCTION",
+      "name": "correction_or_critique",
+      "description": "The comment explicitly challenges or corrects a subject-matter claim, explanation, or approach, or identifies a specific error, unsupported assertion, counterexample, or applicability limit in it. Confusion, thanks, agreement with a correction, reporting deletion of an unspecified statement, or explaining why clarification matters does not by itself constitute a critique."
+    },
+    {
+      "id": "G",
+      "family_id": "SE_FILTER_COMMENT_FUNCTION",
+      "name": "site_administration_comment",
+      "description": "The comment exclusively concerns site administration or post management, such as voting, answer acceptance, tagging, formatting, duplicate handling, closure, or migration, and makes no substantive subject-matter request or contribution."
+    },
+    {
+      "id": "I",
+      "name": "reproduction_information_request",
+      "family_id": "SE_FILTER_COMMENT_FUNCTION",
+      "description": "The comment asks another participant for specific missing data, code, steps, settings, or environment details actually used in a reported experiment, computation, or subject-matter behavior, so that it can be reproduced."
+    },
+    {
+      "id": "Q",
+      "name": "gratitude_or_contribution_appreciation",
+      "family_id": "SE_FILTER_COMMENT_CONTRIBUTION",
+      "description": "The comment expresses the author's sincere thanks or appreciation for another participant's help, explanation, question, answer, or contribution."
+    },
+    {
+      "id": "R",
+      "name": "firsthand_observation_contribution",
+      "family_id": "SE_FILTER_COMMENT_CONTRIBUTION",
+      "description": "The comment contributes an identifiable phenomenon, result, or behavior that the author explicitly reports observing in their own use, test, or participation."
+    },
+    {
+      "id": "S",
+      "name": "relevant_external_resource_contribution",
+      "family_id": "SE_FILTER_COMMENT_CONTRIBUTION",
+      "description": "The comment supplies an identifiable external informational resource and indicates how it is relevant or useful to the current discussion."
+    }
+  ],
+  "atom_implications": [
+    {
+      "child": "I",
+      "parent": "E"
+    }
+  ],
+  "templates": [
+    {
+      "schema_version": 2,
+      "template_id": "F07",
+      "dataset_id": "stackexchange_ai_3k_comments_f07_f28_full_v4",
+      "family_id": "SE_FILTER_COMMENT_FUNCTION",
+      "operator_type": "sem_filter",
+      "name": "clarification_request",
+      "description": "请求澄清或补充信息",
+      "inputs": [
+        {
+          "table": "comments",
+          "fields": [
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "E",
+        "predicate": "The comment asks another participant to supply or clarify substantive information needed to understand, assess, or reproduce a post."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F08",
+      "dataset_id": "stackexchange_ai_3k_comments_f07_f28_full_v4",
+      "family_id": "SE_FILTER_COMMENT_FUNCTION",
+      "operator_type": "sem_filter",
+      "name": "correction_or_critique",
+      "description": "指出错误、质疑或局限",
+      "inputs": [
+        {
+          "table": "comments",
+          "fields": [
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "F",
+        "predicate": "The comment explicitly challenges or corrects a subject-matter claim, explanation, or approach, or identifies a specific error, unsupported assertion, counterexample, or applicability limit in it."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F09",
+      "dataset_id": "stackexchange_ai_3k_comments_f07_f28_full_v4",
+      "family_id": "SE_FILTER_COMMENT_FUNCTION",
+      "operator_type": "sem_filter",
+      "name": "clarification_or_critique",
+      "description": "澄清请求或纠错质疑",
+      "inputs": [
+        {
+          "table": "comments",
+          "fields": [
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "E or F",
+        "predicate": "At least one of the following holds: (1) The comment asks another participant to supply or clarify substantive information needed to understand, assess, or reproduce a post. (2) The comment explicitly challenges or corrects a subject-matter claim, explanation, or approach, or identifies a specific error, unsupported assertion, counterexample, or applicability limit in it."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F10",
+      "dataset_id": "stackexchange_ai_3k_comments_f07_f28_full_v4",
+      "family_id": "SE_FILTER_COMMENT_FUNCTION",
+      "operator_type": "sem_filter",
+      "name": "site_administration_comment",
+      "description": "Site administration or post management only",
+      "inputs": [
+        {
+          "table": "comments",
+          "fields": [
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "G",
+        "predicate": "The comment exclusively concerns site administration or post management, such as voting, answer acceptance, tagging, formatting, duplicate handling, closure, or migration, and makes no substantive subject-matter request or contribution."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F17",
+      "dataset_id": "stackexchange_ai_3k_comments_f07_f28_full_v4",
+      "family_id": "STACKEXCHANGE_COMMENTS_RELATED_FILTERS",
+      "operator_type": "sem_filter",
+      "name": "clarification_and_critique",
+      "description": "Conjunction, disjunction, or difference of the unchanged source predicates.",
+      "inputs": [
+        {
+          "table": "comments",
+          "fields": [
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "E and F",
+        "predicate": "Both of the following statements hold: (1) The comment asks another participant to supply or clarify substantive information needed to understand, assess, or reproduce a post. (2) The comment explicitly challenges or corrects a subject-matter claim, explanation, or approach, or identifies a specific error, unsupported assertion, counterexample, or applicability limit in it."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F18",
+      "dataset_id": "stackexchange_ai_3k_comments_f07_f28_full_v4",
+      "family_id": "SE_FILTER_COMMENT_FUNCTION",
+      "operator_type": "sem_filter",
+      "name": "reproduction_information_request",
+      "description": "The comment asks another participant for specific missing data, code, steps, settings, or environment details actually used in a reported experiment, computation, or subject-matter behavior, so that it can be reproduced.",
+      "inputs": [
+        {
+          "table": "comments",
+          "fields": [
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "I",
+        "predicate": "The comment asks another participant for specific missing data, code, steps, settings, or environment details actually used in a reported experiment, computation, or subject-matter behavior, so that it can be reproduced."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F26",
+      "dataset_id": "stackexchange_ai_3k_comments_f07_f28_full_v4",
+      "family_id": "SE_FILTER_COMMENT_CONTRIBUTION",
+      "operator_type": "sem_filter",
+      "name": "gratitude_or_contribution_appreciation",
+      "description": "The comment expresses the author's sincere thanks or appreciation for another participant's help, explanation, question, answer, or contribution.",
+      "inputs": [
+        {
+          "table": "comments",
+          "fields": [
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "Q",
+        "predicate": "The comment expresses the author's sincere thanks or appreciation for another participant's help, explanation, question, answer, or contribution."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F27",
+      "dataset_id": "stackexchange_ai_3k_comments_f07_f28_full_v4",
+      "family_id": "SE_FILTER_COMMENT_CONTRIBUTION",
+      "operator_type": "sem_filter",
+      "name": "firsthand_observation_contribution",
+      "description": "The comment contributes an identifiable phenomenon, result, or behavior that the author explicitly reports observing in their own use, test, or participation.",
+      "inputs": [
+        {
+          "table": "comments",
+          "fields": [
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "R",
+        "predicate": "The comment contributes an identifiable phenomenon, result, or behavior that the author explicitly reports observing in their own use, test, or participation."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F28",
+      "dataset_id": "stackexchange_ai_3k_comments_f07_f28_full_v4",
+      "family_id": "SE_FILTER_COMMENT_CONTRIBUTION",
+      "operator_type": "sem_filter",
+      "name": "relevant_external_resource_contribution",
+      "description": "The comment supplies an identifiable external informational resource and indicates how it is relevant or useful to the current discussion.",
+      "inputs": [
+        {
+          "table": "comments",
+          "fields": [
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "S",
+        "predicate": "The comment supplies an identifiable external informational resource and indicates how it is relevant or useful to the current discussion."
+      }
+    }
+  ],
+  "atom_exclusions": [
+    {
+      "left": "G",
+      "right": "E",
+      "basis": "whole_comment_administrative_only_definition"
+    },
+    {
+      "left": "G",
+      "right": "F",
+      "basis": "whole_comment_administrative_only_definition"
+    },
+    {
+      "left": "I",
+      "right": "G",
+      "basis": "A substantive reproduction-information request defeats administrative-only scope."
+    }
+  ],
+  "declared_relations": [
+    {
+      "source_template_id": "F17",
+      "target_template_id": "F07",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F17",
+      "target_template_id": "F08",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F18",
+      "target_template_id": "F07",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F17",
+      "target_template_id": "F10",
+      "relation_type": "exclusive",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F18",
+      "target_template_id": "F10",
+      "relation_type": "exclusive",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    }
+  ]
+}

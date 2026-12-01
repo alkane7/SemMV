@@ -1,0 +1,60 @@
+{
+  "reviews": {
+    "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+    "source_table": "reviews",
+    "primary_key": "review_id",
+    "display_name": "Reviews (27 filters, full labels, reviewed)",
+    "source_rows": 3180,
+    "directory": "data/reviews",
+    "semantic_input_fields": [
+      "review_title",
+      "review_text"
+    ]
+  },
+  "pubmed": {
+    "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+    "source_table": "articles",
+    "primary_key": "pmid",
+    "display_name": "PubMed (30 filters, full labels, reviewed)",
+    "source_rows": 3000,
+    "directory": "data/pubmed",
+    "semantic_input_fields": [
+      "title",
+      "abstract"
+    ]
+  },
+  "stackexchange_questions": {
+    "dataset_id": "stackexchange_ai_3k_questions_f00_f22_full_v4",
+    "source_table": "questions",
+    "primary_key": "question_id",
+    "display_name": "Stack Exchange Questions (11 filters, full labels, reviewed)",
+    "source_rows": 3000,
+    "directory": "data/stackexchange_questions",
+    "semantic_input_fields": [
+      "title",
+      "body_text"
+    ]
+  },
+  "stackexchange_answers": {
+    "dataset_id": "stackexchange_ai_3k_answers_f04_f25_full_v4",
+    "source_table": "answers",
+    "primary_key": "answer_id",
+    "display_name": "Stack Exchange Answers (9 filters, full labels, reviewed)",
+    "source_rows": 3339,
+    "directory": "data/stackexchange_answers",
+    "semantic_input_fields": [
+      "body_text"
+    ]
+  },
+  "stackexchange_comments": {
+    "dataset_id": "stackexchange_ai_3k_comments_f07_f28_full_v4",
+    "source_table": "comments",
+    "primary_key": "comment_id",
+    "display_name": "Stack Exchange Comments (9 filters, full labels, reviewed)",
+    "source_rows": 7317,
+    "directory": "data/stackexchange_comments",
+    "semantic_input_fields": [
+      "body_text"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "profile_id": "amazon_reviews_3180_f00_f26_full_v4_mutable",
+  "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+  "display_name": "Reviews (27 filters, full labels, reviewed)",
+  "table": "reviews",
+  "source": {
+    "format": "csv",
+    "path": "reviews.csv"
+  },
+  "field_types": {
+    "review_id": "string",
+    "review_title": "string",
+    "review_text": "string",
+    "rating": "number",
+    "asin": "string",
+    "parent_asin": "string",
+    "user_id": "string",
+    "timestamp_ms": "integer",
+    "helpful_vote": "integer",
+    "verified_purchase": "boolean"
+  },
+  "primary_key": "review_id",
+  "timestamp_field": "timestamp_ms",
+  "immutable_fields": [
+    "review_id",
+    "user_id"
+  ],
+  "update_groups": {
+    "semantic_text": {
+      "field_sets": [
+        [
+          "review_title",
+          "review_text"
+        ]
+      ]
+    },
+    "traditional": {
+      "field_sets": [
+        [
+          "rating"
+        ],
+        [
+          "helpful_vote"
+        ],
+        [
+          "verified_purchase"
+        ],
+        [
+          "timestamp_ms"
+        ]
+      ]
+    },
+    "category": {
+      "field_sets": [
+        [
+          "asin",
+          "parent_asin"
+        ]
+      ]
+    }
+  }
+}

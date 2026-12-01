@@ -1,0 +1,399 @@
+{
+  "schema_version": 2,
+  "catalog_id": "independent_filters_20_full_v1_20261028_stackexchange_questions",
+  "dataset_id": "stackexchange_ai_3k_questions_f00_f22_full_v4",
+  "semantic_atoms": [
+    {
+      "id": "A",
+      "family_id": "SE_FILTER_QUESTION_INTENT",
+      "name": "explanation_request",
+      "description": "The question requests a definition, a conceptual or mathematical explanation (including a proof or derivation), or an explanation of why a subject-matter phenomenon occurs. Assess the content actually requested. A bare choice, factual confirmation, feasibility verdict or list of obstacles is not automatically a definition or explanatory account."
+    },
+    {
+      "id": "B",
+      "family_id": "SE_FILTER_QUESTION_INTENT",
+      "name": "operational_or_diagnostic_request",
+      "description": "The question requests procedural steps, an implementation or configuration choice, a method or benchmark choice for a specified task, or diagnostic actions for an identified subject-matter problem. A specific tool/method/configuration selection can qualify without code or a detailed procedure."
+    },
+    {
+      "id": "C",
+      "family_id": "SE_FILTER_ANSWER_CONTENT",
+      "name": "actionable_guidance",
+      "description": "The answer itself recommends or supplies a specific action, implementation or configuration choice, or code step for a subject-matter task or problem."
+    },
+    {
+      "id": "D",
+      "family_id": "SE_FILTER_ANSWER_CONTENT",
+      "name": "explanatory_content",
+      "description": "The answer provides a definition, conceptual or mathematical explanation, or proposed causal account of its subject matter."
+    },
+    {
+      "id": "E",
+      "family_id": "SE_FILTER_COMMENT_FUNCTION",
+      "name": "clarification_request",
+      "description": "The comment asks another participant to supply or clarify substantive information needed to understand, assess, or reproduce a post."
+    },
+    {
+      "id": "F",
+      "family_id": "SE_FILTER_COMMENT_FUNCTION",
+      "name": "correction_or_critique",
+      "description": "The comment explicitly challenges or corrects a subject-matter claim, explanation, or approach, or identifies a specific error, unsupported assertion, counterexample, or applicability limit in it."
+    },
+    {
+      "id": "G",
+      "family_id": "SE_FILTER_COMMENT_FUNCTION",
+      "name": "site_administration_comment",
+      "description": "The comment exclusively concerns site administration or post management, such as voting, answer acceptance, tagging, formatting, duplicate handling, closure, or migration, and makes no substantive subject-matter request or contribution."
+    },
+    {
+      "id": "H",
+      "name": "mathematical_proof_or_derivation_request",
+      "family_id": "SE_FILTER_QUESTION_INTENT",
+      "description": "The author asks respondents to prove an identifiable subject-matter mathematical claim, derive an identifiable mathematical result, or justify specified mathematical steps in an identifiable proof or derivation."
+    },
+    {
+      "id": "J",
+      "name": "data_acquisition_annotation_or_rights_focus",
+      "family_id": "SE_FILTER_QUESTION_TOPIC",
+      "description": "The question centrally concerns obtaining or accessing training/evaluation data, producing or checking annotations, or permission to use such data."
+    },
+    {
+      "id": "K",
+      "name": "model_interpretability_focus",
+      "family_id": "SE_FILTER_QUESTION_TOPIC",
+      "description": "The question centrally concerns understanding, explaining, or inspecting an AI model's particular decisions, learned representations, or internal decision basis."
+    },
+    {
+      "id": "L",
+      "name": "computational_resource_constraint_focus",
+      "family_id": "SE_FILTER_QUESTION_TOPIC",
+      "description": "Computational time or memory cost, compute hardware capacity, or a computational-resource availability constraint is a substantive analysis focus or condition of the question."
+    },
+    {
+      "id": "M",
+      "name": "privacy_and_personal_data_focus",
+      "family_id": "SE_FILTER_QUESTION_TOPIC",
+      "description": "The question centrally concerns protecting personal or sensitive information, controlling its disclosure, or assessing privacy risks in an AI or data-processing task."
+    }
+  ],
+  "atom_implications": [
+    {
+      "child": "H",
+      "parent": "A"
+    }
+  ],
+  "templates": [
+    {
+      "schema_version": 2,
+      "template_id": "F00",
+      "dataset_id": "stackexchange_ai_3k_questions_f00_f22_full_v4",
+      "family_id": "SE_FILTER_QUESTION_INTENT",
+      "operator_type": "sem_filter",
+      "name": "explanation_request",
+      "description": "请求概念或原理解释",
+      "inputs": [
+        {
+          "table": "questions",
+          "fields": [
+            "title",
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "A",
+        "predicate": "The question requests a definition, a conceptual or mathematical explanation (including a proof or derivation), or an explanation of why a subject-matter phenomenon occurs."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F01",
+      "dataset_id": "stackexchange_ai_3k_questions_f00_f22_full_v4",
+      "family_id": "SE_FILTER_QUESTION_INTENT",
+      "operator_type": "sem_filter",
+      "name": "operational_or_diagnostic_request",
+      "description": "请求操作或诊断指导",
+      "inputs": [
+        {
+          "table": "questions",
+          "fields": [
+            "title",
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "B",
+        "predicate": "The question requests procedural steps, an implementation or configuration choice, a method or benchmark choice for a specified task, or diagnostic actions for an identified subject-matter problem."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F02",
+      "dataset_id": "stackexchange_ai_3k_questions_f00_f22_full_v4",
+      "family_id": "SE_FILTER_QUESTION_INTENT",
+      "operator_type": "sem_filter",
+      "name": "explanation_or_operational_request",
+      "description": "解释或操作求助",
+      "inputs": [
+        {
+          "table": "questions",
+          "fields": [
+            "title",
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "A or B",
+        "predicate": "At least one of the following holds: (1) The question requests a definition, a conceptual or mathematical explanation (including a proof or derivation), or an explanation of why a subject-matter phenomenon occurs. (2) The question requests procedural steps, an implementation or configuration choice, a method or benchmark choice for a specified task, or diagnostic actions for an identified subject-matter problem."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F03",
+      "dataset_id": "stackexchange_ai_3k_questions_f00_f22_full_v4",
+      "family_id": "SE_FILTER_QUESTION_INTENT",
+      "operator_type": "sem_filter",
+      "name": "explanation_and_operational_request",
+      "description": "同时请求解释与操作指导",
+      "inputs": [
+        {
+          "table": "questions",
+          "fields": [
+            "title",
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "A and B",
+        "predicate": "Both of the following hold: (1) The question requests a definition, a conceptual or mathematical explanation (including a proof or derivation), or an explanation of why a subject-matter phenomenon occurs. (2) The question requests procedural steps, an implementation or configuration choice, a method or benchmark choice for a specified task, or diagnostic actions for an identified subject-matter problem."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F11",
+      "dataset_id": "stackexchange_ai_3k_questions_f00_f22_full_v4",
+      "family_id": "STACKEXCHANGE_QUESTIONS_RELATED_FILTERS",
+      "operator_type": "sem_filter",
+      "name": "explanation_without_operational_request",
+      "description": "Conjunction, disjunction, or difference of the unchanged source predicates.",
+      "inputs": [
+        {
+          "table": "questions",
+          "fields": [
+            "title",
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "A and (not B)",
+        "predicate": "Both of the following statements hold: (1) The question requests a definition, a conceptual or mathematical explanation (including a proof or derivation), or an explanation of why a subject-matter phenomenon occurs. (2) It is not the case that the question requests procedural steps, an implementation or configuration choice, a method or benchmark choice for a specified task, or diagnostic actions for an identified subject-matter problem."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F12",
+      "dataset_id": "stackexchange_ai_3k_questions_f00_f22_full_v4",
+      "family_id": "STACKEXCHANGE_QUESTIONS_RELATED_FILTERS",
+      "operator_type": "sem_filter",
+      "name": "operational_without_explanation_request",
+      "description": "Conjunction, disjunction, or difference of the unchanged source predicates.",
+      "inputs": [
+        {
+          "table": "questions",
+          "fields": [
+            "title",
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "B and (not A)",
+        "predicate": "Both of the following statements hold: (1) The question requests procedural steps, an implementation or configuration choice, a method or benchmark choice for a specified task, or diagnostic actions for an identified subject-matter problem. (2) It is not the case that the question requests a definition, a conceptual or mathematical explanation (including a proof or derivation), or an explanation of why a subject-matter phenomenon occurs."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F13",
+      "dataset_id": "stackexchange_ai_3k_questions_f00_f22_full_v4",
+      "family_id": "SE_FILTER_QUESTION_INTENT",
+      "operator_type": "sem_filter",
+      "name": "mathematical_proof_or_derivation_request",
+      "description": "The author asks respondents to prove an identifiable subject-matter mathematical claim, derive an identifiable mathematical result, or justify specified mathematical steps in an identifiable proof or derivation.",
+      "inputs": [
+        {
+          "table": "questions",
+          "fields": [
+            "title",
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "H",
+        "predicate": "The author asks respondents to prove an identifiable subject-matter mathematical claim, derive an identifiable mathematical result, or justify specified mathematical steps in an identifiable proof or derivation."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F19",
+      "dataset_id": "stackexchange_ai_3k_questions_f00_f22_full_v4",
+      "family_id": "SE_FILTER_QUESTION_TOPIC",
+      "operator_type": "sem_filter",
+      "name": "data_acquisition_annotation_or_rights_focus",
+      "description": "The question centrally concerns obtaining or accessing training/evaluation data, producing or checking annotations, or permission to use such data.",
+      "inputs": [
+        {
+          "table": "questions",
+          "fields": [
+            "title",
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "J",
+        "predicate": "The question centrally concerns obtaining or accessing training/evaluation data, producing or checking annotations, or permission to use such data."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F20",
+      "dataset_id": "stackexchange_ai_3k_questions_f00_f22_full_v4",
+      "family_id": "SE_FILTER_QUESTION_TOPIC",
+      "operator_type": "sem_filter",
+      "name": "model_interpretability_focus",
+      "description": "The question centrally concerns understanding, explaining, or inspecting an AI model's particular decisions, learned representations, or internal decision basis.",
+      "inputs": [
+        {
+          "table": "questions",
+          "fields": [
+            "title",
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "K",
+        "predicate": "The question centrally concerns understanding, explaining, or inspecting an AI model's particular decisions, learned representations, or internal decision basis."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F21",
+      "dataset_id": "stackexchange_ai_3k_questions_f00_f22_full_v4",
+      "family_id": "SE_FILTER_QUESTION_TOPIC",
+      "operator_type": "sem_filter",
+      "name": "computational_resource_constraint_focus",
+      "description": "Computational time or memory cost, compute hardware capacity, or a computational-resource availability constraint is a substantive analysis focus or condition of the question.",
+      "inputs": [
+        {
+          "table": "questions",
+          "fields": [
+            "title",
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "L",
+        "predicate": "Computational time or memory cost, compute hardware capacity, or a computational-resource availability constraint is a substantive analysis focus or condition of the question."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F22",
+      "dataset_id": "stackexchange_ai_3k_questions_f00_f22_full_v4",
+      "family_id": "SE_FILTER_QUESTION_TOPIC",
+      "operator_type": "sem_filter",
+      "name": "privacy_and_personal_data_focus",
+      "description": "The question centrally concerns protecting personal or sensitive information, controlling its disclosure, or assessing privacy risks in an AI or data-processing task.",
+      "inputs": [
+        {
+          "table": "questions",
+          "fields": [
+            "title",
+            "body_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "M",
+        "predicate": "The question centrally concerns protecting personal or sensitive information, controlling its disclosure, or assessing privacy risks in an AI or data-processing task."
+      }
+    }
+  ],
+  "atom_exclusions": [
+    {
+      "left": "G",
+      "right": "E",
+      "basis": "whole_comment_administrative_only_definition"
+    },
+    {
+      "left": "G",
+      "right": "F",
+      "basis": "whole_comment_administrative_only_definition"
+    }
+  ],
+  "declared_relations": [
+    {
+      "source_template_id": "F11",
+      "target_template_id": "F00",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F11",
+      "target_template_id": "F01",
+      "relation_type": "exclusive",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F12",
+      "target_template_id": "F01",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F12",
+      "target_template_id": "F00",
+      "relation_type": "exclusive",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F13",
+      "target_template_id": "F00",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F11",
+      "target_template_id": "F12",
+      "relation_type": "exclusive",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F11",
+      "target_template_id": "F03",
+      "relation_type": "exclusive",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F12",
+      "target_template_id": "F03",
+      "relation_type": "exclusive",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    }
+  ]
+}

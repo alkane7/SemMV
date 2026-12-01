@@ -1,0 +1,466 @@
+{
+  "table_count": 5,
+  "source_row_count": 19836,
+  "semantic_template_count": 86,
+  "table_catalog": "data/table_catalog.json",
+  "mv_configuration": "history_derived_candidates",
+  "traces": [
+    {
+      "trace_id": "A1",
+      "scenario": "Repeated Dashboard Queries",
+      "directory": "trace/A1_repeat_dashboard",
+      "history": {
+        "event_count": 20,
+        "query_count": 16,
+        "event_type_counts": {
+          "query": 16,
+          "insert": 1,
+          "update": 2,
+          "delete": 1
+        }
+      },
+      "execution": {
+        "event_count": 10,
+        "query_count": 8,
+        "event_type_counts": {
+          "query": 8,
+          "insert": 1,
+          "update": 1
+        }
+      },
+      "mv_definition_count": 4,
+      "initial_row_counts": {
+        "reviews": 2544,
+        "pubmed": 2400,
+        "stackexchange_questions": 2400,
+        "stackexchange_answers": 2721,
+        "stackexchange_comments": 5916
+      },
+      "execution_start_row_counts": {
+        "reviews": 2569,
+        "pubmed": 2400,
+        "stackexchange_questions": 2400,
+        "stackexchange_answers": 2721,
+        "stackexchange_comments": 5916
+      },
+      "final_row_counts": {
+        "reviews": 2619,
+        "pubmed": 2400,
+        "stackexchange_questions": 2400,
+        "stackexchange_answers": 2721,
+        "stackexchange_comments": 5916
+      }
+    },
+    {
+      "trace_id": "A2",
+      "scenario": "Progressive Drill-Down",
+      "directory": "trace/A2_drill_down",
+      "history": {
+        "event_count": 24,
+        "query_count": 16,
+        "event_type_counts": {
+          "query": 16,
+          "insert": 3,
+          "update": 3,
+          "delete": 2
+        }
+      },
+      "execution": {
+        "event_count": 11,
+        "query_count": 7,
+        "event_type_counts": {
+          "query": 7,
+          "insert": 2,
+          "update": 1,
+          "delete": 1
+        }
+      },
+      "mv_definition_count": 6,
+      "initial_row_counts": {
+        "reviews": 2544,
+        "pubmed": 2400,
+        "stackexchange_questions": 2400,
+        "stackexchange_answers": 2721,
+        "stackexchange_comments": 5916
+      },
+      "execution_start_row_counts": {
+        "reviews": 2619,
+        "pubmed": 2425,
+        "stackexchange_questions": 2400,
+        "stackexchange_answers": 2721,
+        "stackexchange_comments": 5916
+      },
+      "final_row_counts": {
+        "reviews": 2644,
+        "pubmed": 2475,
+        "stackexchange_questions": 2400,
+        "stackexchange_answers": 2721,
+        "stackexchange_comments": 5916
+      }
+    },
+    {
+      "trace_id": "A3",
+      "scenario": "Progressive Roll-Up",
+      "directory": "trace/A3_roll_up",
+      "history": {
+        "event_count": 26,
+        "query_count": 18,
+        "event_type_counts": {
+          "query": 18,
+          "insert": 3,
+          "update": 3,
+          "delete": 2
+        }
+      },
+      "execution": {
+        "event_count": 12,
+        "query_count": 7,
+        "event_type_counts": {
+          "query": 7,
+          "insert": 2,
+          "update": 1,
+          "delete": 2
+        }
+      },
+      "mv_definition_count": 6,
+      "initial_row_counts": {
+        "reviews": 2544,
+        "pubmed": 2400,
+        "stackexchange_questions": 2400,
+        "stackexchange_answers": 2721,
+        "stackexchange_comments": 5916
+      },
+      "execution_start_row_counts": {
+        "reviews": 2569,
+        "pubmed": 2450,
+        "stackexchange_questions": 2416,
+        "stackexchange_answers": 2727,
+        "stackexchange_comments": 5941
+      },
+      "final_row_counts": {
+        "reviews": 2619,
+        "pubmed": 2425,
+        "stackexchange_questions": 2435,
+        "stackexchange_answers": 2737,
+        "stackexchange_comments": 5966
+      }
+    },
+    {
+      "trace_id": "A4",
+      "scenario": "Unrelated Query Control",
+      "directory": "trace/A4_independent_control",
+      "history": {
+        "event_count": 20,
+        "query_count": 14,
+        "event_type_counts": {
+          "query": 14,
+          "insert": 2,
+          "update": 2,
+          "delete": 2
+        }
+      },
+      "execution": {
+        "event_count": 10,
+        "query_count": 6,
+        "event_type_counts": {
+          "query": 6,
+          "insert": 2,
+          "update": 1,
+          "delete": 1
+        }
+      },
+      "mv_definition_count": 5,
+      "initial_row_counts": {
+        "reviews": 2544,
+        "pubmed": 2400,
+        "stackexchange_questions": 2400,
+        "stackexchange_answers": 2721,
+        "stackexchange_comments": 5916
+      },
+      "execution_start_row_counts": {
+        "reviews": 2569,
+        "pubmed": 2400,
+        "stackexchange_questions": 2416,
+        "stackexchange_answers": 2727,
+        "stackexchange_comments": 5941
+      },
+      "final_row_counts": {
+        "reviews": 2569,
+        "pubmed": 2450,
+        "stackexchange_questions": 2435,
+        "stackexchange_answers": 2737,
+        "stackexchange_comments": 5966
+      }
+    },
+    {
+      "trace_id": "A5",
+      "scenario": "Topic Drift and Return",
+      "directory": "trace/A5_drift_and_return",
+      "history": {
+        "event_count": 20,
+        "query_count": 14,
+        "event_type_counts": {
+          "query": 14,
+          "insert": 2,
+          "update": 2,
+          "delete": 2
+        }
+      },
+      "execution": {
+        "event_count": 38,
+        "query_count": 24,
+        "event_type_counts": {
+          "query": 24,
+          "insert": 5,
+          "update": 5,
+          "delete": 4
+        }
+      },
+      "mv_definition_count": 3,
+      "initial_row_counts": {
+        "reviews": 2544,
+        "pubmed": 2400,
+        "stackexchange_questions": 2400,
+        "stackexchange_answers": 2721,
+        "stackexchange_comments": 5916
+      },
+      "execution_start_row_counts": {
+        "reviews": 2594,
+        "pubmed": 2400,
+        "stackexchange_questions": 2400,
+        "stackexchange_answers": 2721,
+        "stackexchange_comments": 5916
+      },
+      "final_row_counts": {
+        "reviews": 2494,
+        "pubmed": 2500,
+        "stackexchange_questions": 2454,
+        "stackexchange_answers": 2752,
+        "stackexchange_comments": 6066
+      }
+    },
+    {
+      "trace_id": "B1",
+      "scenario": "Frequent Small Mutations",
+      "directory": "trace/B1_frequent_small_changes",
+      "history": {
+        "event_count": 26,
+        "query_count": 16,
+        "event_type_counts": {
+          "query": 16,
+          "insert": 4,
+          "update": 4,
+          "delete": 2
+        }
+      },
+      "execution": {
+        "event_count": 26,
+        "query_count": 16,
+        "event_type_counts": {
+          "query": 16,
+          "insert": 4,
+          "update": 4,
+          "delete": 2
+        }
+      },
+      "mv_definition_count": 6,
+      "initial_row_counts": {
+        "reviews": 2544,
+        "pubmed": 2400,
+        "stackexchange_questions": 2400,
+        "stackexchange_answers": 2721,
+        "stackexchange_comments": 5916
+      },
+      "execution_start_row_counts": {
+        "reviews": 2553,
+        "pubmed": 2401,
+        "stackexchange_questions": 2402,
+        "stackexchange_answers": 2722,
+        "stackexchange_comments": 5918
+      },
+      "final_row_counts": {
+        "reviews": 2547,
+        "pubmed": 2407,
+        "stackexchange_questions": 2406,
+        "stackexchange_answers": 2723,
+        "stackexchange_comments": 5926
+      }
+    },
+    {
+      "trace_id": "B2",
+      "scenario": "Periodic Bulk Refresh",
+      "directory": "trace/B2_periodic_bulk_refresh",
+      "history": {
+        "event_count": 28,
+        "query_count": 16,
+        "event_type_counts": {
+          "query": 16,
+          "insert": 6,
+          "delete": 6
+        }
+      },
+      "execution": {
+        "event_count": 56,
+        "query_count": 32,
+        "event_type_counts": {
+          "query": 32,
+          "insert": 12,
+          "delete": 12
+        }
+      },
+      "mv_definition_count": 6,
+      "initial_row_counts": {
+        "reviews": 2544,
+        "pubmed": 2400,
+        "stackexchange_questions": 2400,
+        "stackexchange_answers": 2721,
+        "stackexchange_comments": 5916
+      },
+      "execution_start_row_counts": {
+        "reviews": 2544,
+        "pubmed": 2400,
+        "stackexchange_questions": 2490,
+        "stackexchange_answers": 2780,
+        "stackexchange_comments": 5916
+      },
+      "final_row_counts": {
+        "reviews": 2544,
+        "pubmed": 2400,
+        "stackexchange_questions": 2657,
+        "stackexchange_answers": 2873,
+        "stackexchange_comments": 5916
+      }
+    },
+    {
+      "trace_id": "B3",
+      "scenario": "Append-Only Stream",
+      "directory": "trace/B3_append_only_stream",
+      "history": {
+        "event_count": 24,
+        "query_count": 16,
+        "event_type_counts": {
+          "query": 16,
+          "insert": 8
+        }
+      },
+      "execution": {
+        "event_count": 48,
+        "query_count": 32,
+        "event_type_counts": {
+          "query": 32,
+          "insert": 16
+        }
+      },
+      "mv_definition_count": 6,
+      "initial_row_counts": {
+        "reviews": 1590,
+        "pubmed": 1500,
+        "stackexchange_questions": 1500,
+        "stackexchange_answers": 1876,
+        "stackexchange_comments": 3494
+      },
+      "execution_start_row_counts": {
+        "reviews": 1890,
+        "pubmed": 1800,
+        "stackexchange_questions": 1555,
+        "stackexchange_answers": 1902,
+        "stackexchange_comments": 3694
+      },
+      "final_row_counts": {
+        "reviews": 2290,
+        "pubmed": 2200,
+        "stackexchange_questions": 1787,
+        "stackexchange_answers": 2018,
+        "stackexchange_comments": 4494
+      }
+    },
+    {
+      "trace_id": "B4",
+      "scenario": "Metadata-Only Updates",
+      "directory": "trace/B4_attribute_updates",
+      "history": {
+        "event_count": 24,
+        "query_count": 16,
+        "event_type_counts": {
+          "query": 16,
+          "update": 8
+        }
+      },
+      "execution": {
+        "event_count": 24,
+        "query_count": 16,
+        "event_type_counts": {
+          "query": 16,
+          "update": 8
+        }
+      },
+      "mv_definition_count": 6,
+      "initial_row_counts": {
+        "reviews": 3180,
+        "pubmed": 3000,
+        "stackexchange_questions": 3000,
+        "stackexchange_answers": 3339,
+        "stackexchange_comments": 7317
+      },
+      "execution_start_row_counts": {
+        "reviews": 3180,
+        "pubmed": 3000,
+        "stackexchange_questions": 3000,
+        "stackexchange_answers": 3339,
+        "stackexchange_comments": 7317
+      },
+      "final_row_counts": {
+        "reviews": 3180,
+        "pubmed": 3000,
+        "stackexchange_questions": 3000,
+        "stackexchange_answers": 3339,
+        "stackexchange_comments": 7317
+      }
+    },
+    {
+      "trace_id": "B5",
+      "scenario": "Cascading Thread Mutations",
+      "directory": "trace/B5_cascading_changes",
+      "history": {
+        "event_count": 24,
+        "query_count": 16,
+        "event_type_counts": {
+          "query": 16,
+          "delete": 4,
+          "insert": 4
+        }
+      },
+      "execution": {
+        "event_count": 24,
+        "query_count": 16,
+        "event_type_counts": {
+          "query": 16,
+          "delete": 4,
+          "insert": 4
+        }
+      },
+      "mv_definition_count": 6,
+      "initial_row_counts": {
+        "reviews": 2544,
+        "pubmed": 2400,
+        "stackexchange_questions": 2400,
+        "stackexchange_answers": 2721,
+        "stackexchange_comments": 5916
+      },
+      "execution_start_row_counts": {
+        "reviews": 2544,
+        "pubmed": 2400,
+        "stackexchange_questions": 2448,
+        "stackexchange_answers": 2714,
+        "stackexchange_comments": 5992
+      },
+      "final_row_counts": {
+        "reviews": 2544,
+        "pubmed": 2400,
+        "stackexchange_questions": 2482,
+        "stackexchange_answers": 2730,
+        "stackexchange_comments": 6004
+      }
+    }
+  ]
+}

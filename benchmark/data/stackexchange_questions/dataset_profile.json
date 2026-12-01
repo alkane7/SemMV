@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "profile_id": "stackexchange_ai_3k_questions_f00_f22_full_v4_mutable",
+  "dataset_id": "stackexchange_ai_3k_questions_f00_f22_full_v4",
+  "display_name": "Stack Exchange Questions (11 filters, full labels, reviewed)",
+  "table": "questions",
+  "source": {
+    "format": "csv",
+    "path": "questions.csv"
+  },
+  "field_types": {
+    "question_id": "integer",
+    "title": "string",
+    "body_html": "string",
+    "body_text": "string",
+    "tags": "json_array[string]",
+    "creation_date": "datetime_utc",
+    "last_activity_date": "datetime_utc",
+    "last_edit_date": "datetime_utc",
+    "score": "integer",
+    "view_count": "integer",
+    "owner_user_id": "integer",
+    "link": "string",
+    "content_license": "string"
+  },
+  "primary_key": "question_id",
+  "timestamp_field": "creation_date",
+  "nullable_fields": [
+    "last_edit_date",
+    "owner_user_id",
+    "content_license"
+  ],
+  "immutable_fields": [
+    "question_id",
+    "body_html",
+    "last_activity_date",
+    "last_edit_date",
+    "owner_user_id",
+    "link",
+    "content_license"
+  ],
+  "update_groups": {
+    "semantic_text": {
+      "field_sets": [
+        [
+          "title",
+          "body_text"
+        ]
+      ]
+    },
+    "traditional": {
+      "field_sets": [
+        [
+          "score"
+        ],
+        [
+          "tags"
+        ],
+        [
+          "creation_date"
+        ],
+        [
+          "view_count"
+        ]
+      ]
+    }
+  }
+}

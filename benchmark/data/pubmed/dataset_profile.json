@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "profile_id": "pubmed_mesh_3k_f00_f29_full_v4_mutable",
+  "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+  "display_name": "PubMed (30 filters, full labels, reviewed)",
+  "table": "articles",
+  "source": {
+    "format": "csv",
+    "path": "articles.csv"
+  },
+  "field_types": {
+    "pmid": "string",
+    "doi": "string",
+    "title": "string",
+    "abstract": "string",
+    "journal": "string",
+    "publication_year": "integer",
+    "journal_publication_year": "integer",
+    "electronic_publication_year": "integer",
+    "language": "json_array[string]",
+    "publication_types": "json_array[string]",
+    "mesh_terms": "json_array[string]",
+    "mesh_major_topics": "json_array[string]",
+    "indexing_method": "string",
+    "medline_status": "string",
+    "authors": "json_array[string]"
+  },
+  "primary_key": "pmid",
+  "timestamp_field": "publication_year",
+  "nullable_fields": [
+    "doi",
+    "journal",
+    "journal_publication_year",
+    "electronic_publication_year",
+    "medline_status"
+  ],
+  "immutable_fields": [
+    "pmid",
+    "doi"
+  ],
+  "update_groups": {
+    "semantic_text": {
+      "field_sets": [
+        [
+          "title",
+          "abstract"
+        ]
+      ]
+    },
+    "publication_metadata": {
+      "field_sets": [
+        [
+          "journal",
+          "publication_year",
+          "journal_publication_year",
+          "electronic_publication_year"
+        ],
+        [
+          "language",
+          "publication_types"
+        ],
+        [
+          "indexing_method",
+          "medline_status"
+        ]
+      ]
+    },
+    "semantic_indexing": {
+      "field_sets": [
+        [
+          "mesh_terms",
+          "mesh_major_topics"
+        ]
+      ]
+    },
+    "authorship": {
+      "field_sets": [
+        [
+          "authors"
+        ]
+      ]
+    }
+  }
+}

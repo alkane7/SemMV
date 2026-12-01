@@ -1,0 +1,901 @@
+{
+  "schema_version": 2,
+  "catalog_id": "independent_filters_20_full_v1_20261028_pubmed",
+  "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+  "semantic_atoms": [
+    {
+      "id": "A",
+      "family_id": "PM_FILTER_STUDY_DESIGN",
+      "name": "Human interventional study",
+      "description": "The article reports original results from a human study in which investigators assigned participants to an intervention or experimental condition and evaluated its effects. The current article must report original human assignment and resulting observations. Assigned animal treatments and a review of prior human interventions do not qualify."
+    },
+    {
+      "id": "B",
+      "family_id": "PM_FILTER_STUDY_DESIGN",
+      "name": "Randomized controlled trial",
+      "description": "The article reports original results evaluating the effects of intervention conditions or sequences to which investigators randomly assigned human participants, individually or in clusters. The current article must report its own original randomized human study. Inclusion of earlier RCTs in a review is false even if every included study is randomized."
+    },
+    {
+      "id": "C",
+      "family_id": "PM_FILTER_STUDY_DESIGN",
+      "name": "Human observational study",
+      "description": "The article reports original observational findings from human participants or human clinical or population data, without investigator-assigned intervention or exposure for that analysis."
+    },
+    {
+      "id": "D",
+      "family_id": "PM_FILTER_STUDY_DESIGN",
+      "name": "Evidence synthesis",
+      "description": "The article reports an evidence synthesis that combines findings from multiple prior studies. A completed synthesis of prior studies can coexist with original participant research in the same article. A hybrid primary-study plus review/meta-analysis article is not automatically false."
+    },
+    {
+      "id": "E",
+      "family_id": "PM_FILTER_STUDY_DESIGN",
+      "name": "Biological experiment outside living human participants",
+      "description": "The article reports original biological experiments that manipulate conditions in animals, cells, tissues, or other biological systems outside living human participants."
+    },
+    {
+      "id": "N",
+      "family_id": "PM_FILTER_STUDY_DESIGN",
+      "name": "Primary empirical biomedical research",
+      "description": "The article reports original empirical biomedical findings from observed or experimentally generated data, including original secondary analyses, rather than an evidence synthesis alone."
+    },
+    {
+      "id": "G",
+      "family_id": "PM_FILTER_EVIDENCE_FOCUS",
+      "name": "Treatment effectiveness",
+      "description": "The article reports or synthesizes human evidence evaluating whether a treatment, procedure, or preventive intervention changes health outcomes."
+    },
+    {
+      "id": "H",
+      "family_id": "PM_FILTER_EVIDENCE_FOCUS",
+      "name": "Safety or harm",
+      "description": "The article reports or synthesizes human evidence evaluating the occurrence or absence of adverse effects, complications, toxicity, or other clinically important harms."
+    },
+    {
+      "id": "I",
+      "family_id": "PM_FILTER_EVIDENCE_FOCUS",
+      "name": "Diagnostic evidence",
+      "description": "The article reports or synthesizes human evidence evaluating a method's ability to detect or diagnose a medical condition."
+    },
+    {
+      "id": "J",
+      "family_id": "PM_FILTER_EVIDENCE_FOCUS",
+      "name": "Prognostic evidence",
+      "description": "The article reports or synthesizes human evidence evaluating prognostic factors, risk stratification, or models intended to predict future clinical outcomes, such as disease occurrence, progression, recurrence, or survival. A descriptive demographic profile of outcome cases, with no comparator, longitudinal outcome prediction or evaluated risk association, does not establish prognostic evidence merely by claiming to identify high-risk groups."
+    },
+    {
+      "id": "K",
+      "family_id": "PM_FILTER_EVIDENCE_FOCUS",
+      "name": "Disease mechanism",
+      "description": "The article reports or synthesizes evidence about a biological process explaining disease or treatment response."
+    },
+    {
+      "id": "Q",
+      "family_id": "PM_FILTER_EVIDENCE_FOCUS",
+      "name": "Clinical decision relevance",
+      "description": "The article reports or synthesizes human clinical evidence relevant to decisions about treatment, prevention, safety, diagnosis, prognosis, or monitoring."
+    },
+    {
+      "id": "L",
+      "name": "quantitative_evidence_synthesis",
+      "family_id": "PM_FILTER_STUDY_DESIGN",
+      "description": "The article reports an evidence synthesis that quantitatively combines outcome results or effect estimates from at least two previously conducted studies."
+    },
+    {
+      "id": "M",
+      "name": "pediatric_population_focus",
+      "family_id": "PM_FILTER_POPULATION",
+      "description": "Children, adolescents, infants, or neonates are a principal population or substantive discussion focus of the article."
+    },
+    {
+      "id": "O",
+      "name": "older_adult_population_focus",
+      "family_id": "PM_FILTER_POPULATION",
+      "description": "Older adults or geriatric human populations are a principal population or substantive discussion focus of the article."
+    },
+    {
+      "id": "P",
+      "name": "health_economic_focus",
+      "family_id": "PM_FILTER_TOPIC",
+      "description": "The article centrally analyzes healthcare spending, healthcare utilization or resource allocation, or health-related economic burden, affordability, or economic value."
+    },
+    {
+      "id": "R",
+      "name": "social_health_disparity_focus",
+      "family_id": "PM_FILTER_TOPIC",
+      "description": "The article centrally examines or discusses differences in health, healthcare access, or care between human groups defined by social or structural circumstances."
+    },
+    {
+      "id": "S",
+      "name": "artificial_intelligence_focus",
+      "family_id": "PM_FILTER_TOPIC",
+      "description": "Artificial intelligence or machine learning methods, applications, evaluation, or implications are a principal research or substantive discussion focus of the article."
+    }
+  ],
+  "atom_implications": [
+    {
+      "child": "B",
+      "parent": "A"
+    },
+    {
+      "child": "A",
+      "parent": "N"
+    },
+    {
+      "child": "C",
+      "parent": "N"
+    },
+    {
+      "child": "E",
+      "parent": "N"
+    },
+    {
+      "child": "G",
+      "parent": "Q"
+    },
+    {
+      "child": "H",
+      "parent": "Q"
+    },
+    {
+      "child": "I",
+      "parent": "Q"
+    },
+    {
+      "child": "J",
+      "parent": "Q"
+    },
+    {
+      "child": "L",
+      "parent": "D"
+    }
+  ],
+  "templates": [
+    {
+      "schema_version": 2,
+      "template_id": "F00",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_STUDY_DESIGN",
+      "operator_type": "sem_filter",
+      "name": "primary_empirical_research",
+      "description": "Select reported original empirical biomedical findings, including original secondary analyses but excluding evidence synthesis alone.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "N",
+        "predicate": "The article reports original empirical biomedical findings from observed or experimentally generated data, including original secondary analyses, rather than an evidence synthesis alone."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F01",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_STUDY_DESIGN",
+      "operator_type": "sem_filter",
+      "name": "human_primary_research",
+      "description": "Select reported original human interventional or observational findings.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "A or C",
+        "predicate": "The article reports original empirical findings from a human interventional or observational study of participants, patients, or human populations."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F02",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_STUDY_DESIGN",
+      "operator_type": "sem_filter",
+      "name": "human_primary_research_paraphrase",
+      "description": "A paraphrase with exactly the same human interventional-or-observational scope as F01.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "A or C",
+        "predicate": "The article presents original empirical results from a human interventional or observational study of participants, patients, or human populations."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F03",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_STUDY_DESIGN",
+      "operator_type": "sem_filter",
+      "name": "human_interventional_study",
+      "description": "Select reported original findings evaluating investigator-assigned conditions in human participants.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "A",
+        "predicate": "The article reports original results from a human study in which investigators assigned participants to an intervention or experimental condition and evaluated its effects."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F04",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_STUDY_DESIGN",
+      "operator_type": "sem_filter",
+      "name": "randomized_controlled_trial",
+      "description": "Select reported original effects of randomly assigned human intervention conditions or sequences.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "B",
+        "predicate": "The article reports original results evaluating the effects of intervention conditions or sequences to which investigators randomly assigned human participants, individually or in clusters."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F05",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_STUDY_DESIGN",
+      "operator_type": "sem_filter",
+      "name": "human_observational_study",
+      "description": "Select reported original observational findings from human participants or human clinical or population data.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "C",
+        "predicate": "The article reports original observational findings from human participants or human clinical or population data, without investigator-assigned intervention or exposure for that analysis."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F06",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_STUDY_DESIGN",
+      "operator_type": "sem_filter",
+      "name": "evidence_synthesis",
+      "description": "Select reported syntheses of multiple prior studies, allowing a separate original-study component in the same article.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "D",
+        "predicate": "The article reports an evidence synthesis that combines findings from multiple prior studies."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F07",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_STUDY_DESIGN",
+      "operator_type": "sem_filter",
+      "name": "nonparticipant_biological_experiment",
+      "description": "Select reported biological experiments outside living human participants, including human-derived cells or tissues and mixed-study articles.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "E",
+        "predicate": "The article reports original biological experiments that manipulate conditions in animals, cells, tissues, or other biological systems outside living human participants."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F08",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_STUDY_DESIGN",
+      "operator_type": "sem_filter",
+      "name": "human_or_nonparticipant_biological_experiment",
+      "description": "Select exactly the union of F03 human intervention studies and F07 biological experiments outside living human participants.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "A or E",
+        "predicate": "Either the article reports original results from a human study in which investigators assigned participants to an intervention or experimental condition and evaluated its effects or the article reports original biological experiments that manipulate conditions in animals, cells, tissues, or other biological systems outside living human participants."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F09",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_EVIDENCE_FOCUS",
+      "operator_type": "sem_filter",
+      "name": "clinical_decision_relevance",
+      "description": "Select reported or synthesized human clinical evidence relevant to patient-care decisions.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "Q",
+        "predicate": "The article reports or synthesizes human clinical evidence relevant to decisions about treatment, prevention, safety, diagnosis, prognosis, or monitoring."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F10",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_EVIDENCE_FOCUS",
+      "operator_type": "sem_filter",
+      "name": "treatment_effectiveness",
+      "description": "Select human evidence evaluating intervention effects on health outcomes, regardless of beneficial, null, mixed, or harmful findings.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "G",
+        "predicate": "The article reports or synthesizes human evidence evaluating whether a treatment, procedure, or preventive intervention changes health outcomes."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F11",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_EVIDENCE_FOCUS",
+      "operator_type": "sem_filter",
+      "name": "safety_or_harm",
+      "description": "Select human evidence evaluating clinically important harms, including the assessed absence of harm.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "H",
+        "predicate": "The article reports or synthesizes human evidence evaluating the occurrence or absence of adverse effects, complications, toxicity, or other clinically important harms."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F12",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_EVIDENCE_FOCUS",
+      "operator_type": "sem_filter",
+      "name": "diagnostic_evidence",
+      "description": "Select human evidence evaluating detection or diagnostic ability for a medical condition.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "I",
+        "predicate": "The article reports or synthesizes human evidence evaluating a method's ability to detect or diagnose a medical condition."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F13",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_EVIDENCE_FOCUS",
+      "operator_type": "sem_filter",
+      "name": "prognostic_evidence",
+      "description": "Select human prognostic factors, risk stratification, or models for future clinical outcomes; follow-up endpoints alone do not qualify.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "J",
+        "predicate": "The article reports or synthesizes human evidence evaluating prognostic factors, risk stratification, or models intended to predict future clinical outcomes, such as disease occurrence, progression, recurrence, or survival."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F14",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_EVIDENCE_FOCUS",
+      "operator_type": "sem_filter",
+      "name": "treatment_effect_or_harm",
+      "description": "Select exactly F10 or F11; the harm branch does not require a therapeutic intervention.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "G or H",
+        "predicate": "Either the article reports or synthesizes human evidence evaluating whether a treatment, procedure, or preventive intervention changes health outcomes or the article reports or synthesizes human evidence evaluating the occurrence or absence of adverse effects, complications, toxicity, or other clinically important harms."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F15",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_EVIDENCE_FOCUS",
+      "operator_type": "sem_filter",
+      "name": "diagnostic_or_prognostic_evidence",
+      "description": "Select exactly F12 diagnostic evidence or F13 prognostic evidence.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "I or J",
+        "predicate": "Either the article reports or synthesizes human evidence evaluating a method's ability to detect or diagnose a medical condition or the article reports or synthesizes human evidence evaluating prognostic factors, risk stratification, or models intended to predict future clinical outcomes, such as disease occurrence, progression, recurrence, or survival."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F16",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_EVIDENCE_FOCUS",
+      "operator_type": "sem_filter",
+      "name": "harm_or_future_risk",
+      "description": "Select exactly F11 harm evidence or F13 prognostic evidence.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "H or J",
+        "predicate": "Either the article reports or synthesizes human evidence evaluating the occurrence or absence of adverse effects, complications, toxicity, or other clinically important harms or the article reports or synthesizes human evidence evaluating prognostic factors, risk stratification, or models intended to predict future clinical outcomes, such as disease occurrence, progression, recurrence, or survival."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F17",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_EVIDENCE_FOCUS",
+      "operator_type": "sem_filter",
+      "name": "disease_mechanism",
+      "description": "Select reported or synthesized evidence about disease or treatment-response mechanisms in human or other biological systems.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "K",
+        "predicate": "The article reports or synthesizes evidence about a biological process explaining disease or treatment response."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F18",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_EVIDENCE_FOCUS",
+      "operator_type": "sem_filter",
+      "name": "intervention_effect_or_mechanism",
+      "description": "Select exactly F10 human treatment-effect evidence or F17 mechanism evidence; the mechanism branch may be nonhuman.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "G or K",
+        "predicate": "Either the article reports or synthesizes human evidence evaluating whether a treatment, procedure, or preventive intervention changes health outcomes or the article reports or synthesizes evidence about a biological process explaining disease or treatment response."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F19",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PUBMED_RELATED_FILTERS",
+      "operator_type": "sem_filter",
+      "name": "human_intervention_with_treatment_effect_evidence",
+      "description": "Conjunction, disjunction, or difference of the unchanged source predicates.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "A and G",
+        "predicate": "Both of the following statements hold: (1) The article reports original results from a human study in which investigators assigned participants to an intervention or experimental condition and evaluated its effects. (2) The article reports or synthesizes human evidence evaluating whether a treatment, procedure, or preventive intervention changes health outcomes."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F20",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PUBMED_RELATED_FILTERS",
+      "operator_type": "sem_filter",
+      "name": "randomized_trial_with_treatment_effect_evidence",
+      "description": "Conjunction, disjunction, or difference of the unchanged source predicates.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "B and G",
+        "predicate": "Both of the following statements hold: (1) The article reports original results evaluating the effects of intervention conditions or sequences to which investigators randomly assigned human participants, individually or in clusters. (2) The article reports or synthesizes human evidence evaluating whether a treatment, procedure, or preventive intervention changes health outcomes."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F21",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PUBMED_RELATED_FILTERS",
+      "operator_type": "sem_filter",
+      "name": "treatment_effect_and_harm_evidence",
+      "description": "Conjunction, disjunction, or difference of the unchanged source predicates.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "G and H",
+        "predicate": "Both of the following statements hold: (1) The article reports or synthesizes human evidence evaluating whether a treatment, procedure, or preventive intervention changes health outcomes. (2) The article reports or synthesizes human evidence evaluating the occurrence or absence of adverse effects, complications, toxicity, or other clinically important harms."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F22",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PUBMED_RELATED_FILTERS",
+      "operator_type": "sem_filter",
+      "name": "diagnostic_and_prognostic_evidence",
+      "description": "Conjunction, disjunction, or difference of the unchanged source predicates.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "I and J",
+        "predicate": "Both of the following statements hold: (1) The article reports or synthesizes human evidence evaluating a method's ability to detect or diagnose a medical condition. (2) The article reports or synthesizes human evidence evaluating prognostic factors, risk stratification, or models intended to predict future clinical outcomes, such as disease occurrence, progression, recurrence, or survival."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F23",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PUBMED_RELATED_FILTERS",
+      "operator_type": "sem_filter",
+      "name": "human_observational_with_prognostic_evidence",
+      "description": "Conjunction, disjunction, or difference of the unchanged source predicates.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "C and J",
+        "predicate": "Both of the following statements hold: (1) The article reports original observational findings from human participants or human clinical or population data, without investigator-assigned intervention or exposure for that analysis. (2) The article reports or synthesizes human evidence evaluating prognostic factors, risk stratification, or models intended to predict future clinical outcomes, such as disease occurrence, progression, recurrence, or survival."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F24",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_STUDY_DESIGN",
+      "operator_type": "sem_filter",
+      "name": "quantitative_evidence_synthesis",
+      "description": "The article reports an evidence synthesis that quantitatively combines outcome results or effect estimates from at least two previously conducted studies.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "L",
+        "predicate": "The article reports an evidence synthesis that quantitatively combines outcome results or effect estimates from at least two previously conducted studies."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F25",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_POPULATION",
+      "operator_type": "sem_filter",
+      "name": "pediatric_population_focus",
+      "description": "Children, adolescents, infants, or neonates are a principal population or substantive discussion focus of the article.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "M",
+        "predicate": "Children, adolescents, infants, or neonates are a principal population or substantive discussion focus of the article."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F26",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_POPULATION",
+      "operator_type": "sem_filter",
+      "name": "older_adult_population_focus",
+      "description": "Older adults or geriatric human populations are a principal population or substantive discussion focus of the article.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "O",
+        "predicate": "Older adults or geriatric human populations are a principal population or substantive discussion focus of the article."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F27",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_TOPIC",
+      "operator_type": "sem_filter",
+      "name": "health_economic_focus",
+      "description": "The article centrally analyzes healthcare spending, healthcare utilization or resource allocation, or health-related economic burden, affordability, or economic value.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "P",
+        "predicate": "The article centrally analyzes healthcare spending, healthcare utilization or resource allocation, or health-related economic burden, affordability, or economic value."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F28",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_TOPIC",
+      "operator_type": "sem_filter",
+      "name": "social_health_disparity_focus",
+      "description": "The article centrally examines or discusses differences in health, healthcare access, or care between human groups defined by social or structural circumstances.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "R",
+        "predicate": "The article centrally examines or discusses differences in health, healthcare access, or care between human groups defined by social or structural circumstances."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F29",
+      "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+      "family_id": "PM_FILTER_TOPIC",
+      "operator_type": "sem_filter",
+      "name": "artificial_intelligence_focus",
+      "description": "Artificial intelligence or machine learning methods, applications, evaluation, or implications are a principal research or substantive discussion focus of the article.",
+      "inputs": [
+        {
+          "table": "articles",
+          "fields": [
+            "title",
+            "abstract"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "S",
+        "predicate": "Artificial intelligence or machine learning methods, applications, evaluation, or implications are a principal research or substantive discussion focus of the article."
+      }
+    }
+  ],
+  "declared_relations": [
+    {
+      "source_template_id": "F19",
+      "target_template_id": "F03",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F19",
+      "target_template_id": "F10",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F20",
+      "target_template_id": "F04",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F20",
+      "target_template_id": "F10",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F21",
+      "target_template_id": "F10",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F21",
+      "target_template_id": "F11",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F22",
+      "target_template_id": "F12",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F22",
+      "target_template_id": "F13",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F23",
+      "target_template_id": "F05",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F23",
+      "target_template_id": "F13",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F24",
+      "target_template_id": "F06",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F20",
+      "target_template_id": "F19",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    }
+  ]
+}

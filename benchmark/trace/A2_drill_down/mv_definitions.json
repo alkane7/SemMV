@@ -1,0 +1,181 @@
+{
+  "configuration": "discussed_optional_history_candidates",
+  "materialization_required": false,
+  "counts_as_of": "source_history_query",
+  "candidates": [
+    {
+      "mv_id": "A2_1",
+      "trace_id": "A2",
+      "source_history_step": 1,
+      "source_event_id": "E000001",
+      "source_true_rows": 1343,
+      "source_uncertain_rows": 17,
+      "source_candidate_rows": 2544,
+      "query": {
+        "event_id": "E000001",
+        "query_instance_id": "H.reviews.Q000001",
+        "query_signature": "5deb4c95f527214ccf769d98",
+        "workload_stage": "history",
+        "table_key": "reviews",
+        "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+        "source_table": "reviews",
+        "primary_key": "review_id",
+        "template_id": "F10",
+        "template_key": "reviews.F10",
+        "input_fields": [
+          "review_title",
+          "review_text"
+        ],
+        "semantic_expression": "F",
+        "predicate": "The review supports an evaluation of the product with concrete observations from the reviewer's own use or direct observation of the product.",
+        "traditional_conditions": [],
+        "parameters": {}
+      }
+    },
+    {
+      "mv_id": "A2_2",
+      "trace_id": "A2",
+      "source_history_step": 19,
+      "source_event_id": "E000019",
+      "source_true_rows": 42,
+      "source_uncertain_rows": 19,
+      "source_candidate_rows": 2619,
+      "query": {
+        "event_id": "E000019",
+        "query_instance_id": "H.reviews.Q000006",
+        "query_signature": "379923f2b882eb4b91ee019c",
+        "workload_stage": "history",
+        "table_key": "reviews",
+        "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+        "source_table": "reviews",
+        "primary_key": "review_id",
+        "template_id": "F02",
+        "template_key": "reviews.F02",
+        "input_fields": [
+          "review_title",
+          "review_text"
+        ],
+        "semantic_expression": "A or B or C or D or E",
+        "predicate": "The order involved an item, version or count different from what was ordered or promised, a product physically damaged when received, or delivery that was late or never completed.",
+        "traditional_conditions": [],
+        "parameters": {}
+      }
+    },
+    {
+      "mv_id": "A2_3",
+      "trace_id": "A2",
+      "source_history_step": 7,
+      "source_event_id": "E000007",
+      "source_true_rows": 1591,
+      "source_uncertain_rows": 5,
+      "source_candidate_rows": 2450,
+      "query": {
+        "event_id": "E000007",
+        "query_instance_id": "H.pubmed.Q000003",
+        "query_signature": "1ad1e50c9f1e2cc2ec6efe29",
+        "workload_stage": "history",
+        "table_key": "pubmed",
+        "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+        "source_table": "articles",
+        "primary_key": "pmid",
+        "template_id": "F05",
+        "template_key": "pubmed.F05",
+        "input_fields": [
+          "title",
+          "abstract"
+        ],
+        "semantic_expression": "C",
+        "predicate": "The article reports original observational findings from human participants or human clinical or population data, without investigator-assigned intervention or exposure for that analysis.",
+        "traditional_conditions": [],
+        "parameters": {}
+      }
+    },
+    {
+      "mv_id": "A2_4",
+      "trace_id": "A2",
+      "source_history_step": 13,
+      "source_event_id": "E000013",
+      "source_true_rows": 1540,
+      "source_uncertain_rows": 3,
+      "source_candidate_rows": 2450,
+      "query": {
+        "event_id": "E000013",
+        "query_instance_id": "H.pubmed.Q000004",
+        "query_signature": "47ad72b9d4dcedfa95423c69",
+        "workload_stage": "history",
+        "table_key": "pubmed",
+        "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+        "source_table": "articles",
+        "primary_key": "pmid",
+        "template_id": "F09",
+        "template_key": "pubmed.F09",
+        "input_fields": [
+          "title",
+          "abstract"
+        ],
+        "semantic_expression": "Q",
+        "predicate": "The article reports or synthesizes human clinical evidence relevant to decisions about treatment, prevention, safety, diagnosis, prognosis, or monitoring.",
+        "traditional_conditions": [],
+        "parameters": {}
+      }
+    },
+    {
+      "mv_id": "A2_5",
+      "trace_id": "A2",
+      "source_history_step": 8,
+      "source_event_id": "E000008",
+      "source_true_rows": 289,
+      "source_uncertain_rows": 13,
+      "source_candidate_rows": 2594,
+      "query": {
+        "event_id": "E000008",
+        "query_instance_id": "H.reviews.Q000003",
+        "query_signature": "f5faf9d31b5e7a8756ccf171",
+        "workload_stage": "history",
+        "table_key": "reviews",
+        "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+        "source_table": "reviews",
+        "primary_key": "review_id",
+        "template_id": "F14",
+        "template_key": "reviews.F14",
+        "input_fields": [
+          "review_title",
+          "review_text"
+        ],
+        "semantic_expression": "G or H",
+        "predicate": "The review supports an evaluation of the product with either concrete first-hand observations of its performance or durability over sustained use, or a concrete first-hand comparison to another product, version, or prior product experience.",
+        "traditional_conditions": [],
+        "parameters": {}
+      }
+    },
+    {
+      "mv_id": "A2_6",
+      "trace_id": "A2",
+      "source_history_step": 14,
+      "source_event_id": "E000014",
+      "source_true_rows": 345,
+      "source_uncertain_rows": 1,
+      "source_candidate_rows": 2450,
+      "query": {
+        "event_id": "E000014",
+        "query_instance_id": "H.pubmed.Q000005",
+        "query_signature": "a4b111177621994bd639e150",
+        "workload_stage": "history",
+        "table_key": "pubmed",
+        "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+        "source_table": "articles",
+        "primary_key": "pmid",
+        "template_id": "F15",
+        "template_key": "pubmed.F15",
+        "input_fields": [
+          "title",
+          "abstract"
+        ],
+        "semantic_expression": "I or J",
+        "predicate": "Either the article reports or synthesizes human evidence evaluating a method's ability to detect or diagnose a medical condition or the article reports or synthesizes human evidence evaluating prognostic factors, risk stratification, or models intended to predict future clinical outcomes, such as disease occurrence, progression, recurrence, or survival.",
+        "traditional_conditions": [],
+        "parameters": {}
+      }
+    }
+  ]
+}

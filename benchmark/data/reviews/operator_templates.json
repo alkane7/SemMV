@@ -1,0 +1,861 @@
+{
+  "schema_version": 2,
+  "catalog_id": "independent_filters_20_full_v1_20261028_reviews",
+  "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+  "semantic_atoms": [
+    {
+      "id": "A",
+      "family_id": "AR_FILTER_FULFILLMENT",
+      "name": "Wrong item",
+      "description": "The customer received a different product or item type from the one ordered. A wrong size, color, model, or version of the correct product type is a wrong variant, not a wrong item. A product that merely disappoints or differs from advertising does not establish a wrong-item delivery."
+    },
+    {
+      "id": "B",
+      "family_id": "AR_FILTER_FULFILLMENT",
+      "name": "Incorrect quantity",
+      "description": "The number of delivered units or explicitly promised included pieces differs from the number ordered or promised. This includes missing promised pieces or an unintended extra quantity. A smaller size, capacity, volume, or weight is not an item-count error. A deliberate free bonus is not an order error."
+    },
+    {
+      "id": "C",
+      "family_id": "AR_FILTER_FULFILLMENT",
+      "name": "Damaged on arrival",
+      "description": "The product was already physically broken or damaged when received or first unpacked, including explicitly reported arrival leakage. Damage developing during later use, ordinary poor performance, a defect without reported physical damage, or damage only to outer packaging does not establish arrival damage. No claim about who caused the damage is required."
+    },
+    {
+      "id": "D",
+      "family_id": "AR_FILTER_FULFILLMENT",
+      "name": "Late or missing delivery",
+      "description": "The order arrived later than promised or reasonably explicitly described as late, was reported lost or never delivered, or remained undelivered after an explicitly exceeded expected date. Merely waiting for an order, without reported lateness or loss, is insufficient. A missing part inside an otherwise delivered order is a quantity issue, not non-delivery of the order."
+    },
+    {
+      "id": "E",
+      "family_id": "AR_FILTER_FULFILLMENT",
+      "name": "Wrong variant",
+      "description": "The correct product type arrived in a size, color, model, or version different from the one ordered. A correctly supplied variant that fits badly, looks different than expected, or disappoints is not a wrong-variant order error without evidence of an ordered-versus-received mismatch."
+    },
+    {
+      "id": "N",
+      "family_id": "AR_FILTER_FULFILLMENT",
+      "name": "Any negative review",
+      "description": "At least one actual purchase-related problem, complaint, or disappointment is reported, involving the product, order, delivery, seller, or service. This is presence of a negative experience, not overall negative sentiment. Explicit order errors and arrival damage count even when the reviewer is happy overall or the problem was resolved. Praise alone, neutral descriptions, and hypothetical concerns do not count. Explicit regret about an actual purchase choice can qualify even when the product is praised. A future wish to buy more alone does not."
+    },
+    {
+      "id": "T",
+      "family_id": "AR_FILTER_DELIVERY_SUCCESS",
+      "name": "Timely delivery without delivery failure",
+      "description": "The customer explicitly reports receiving the order on time, earlier than expected, or with prompt/fast delivery, and the review reports no actual late or missing delivery for any discussed purchase. This is not simply absence of a delivery complaint. Any actual late/non-delivery in the review disqualifies T, even when a replacement arrives promptly. Product damage, incorrect items, quantity mismatches or quality complaints do not by themselves disqualify timely delivery."
+    },
+    {
+      "id": "F",
+      "family_id": "AR_FILTER_EVIDENCE",
+      "name": "Evidence-grounded review",
+      "description": "The review supports an evaluation of the product with concrete observations from the reviewer's own use or direct observation of the product. Direct observations of texture, pigmentation, sturdiness, weight or arrival product damage can qualify without an operating test when they concretely support product evaluation."
+    },
+    {
+      "id": "G",
+      "family_id": "AR_FILTER_EVIDENCE",
+      "name": "Long-term-use evidence",
+      "description": "The review supports an evaluation of the product with concrete first-hand observations of its performance or durability over sustained use. Duration must concern actual use of the reviewed product. Years of crafting, earlier purchases, shopping history, ownership, repeat purchase or repeated events without an extended period do not establish sustained current-product use."
+    },
+    {
+      "id": "H",
+      "family_id": "AR_FILTER_EVIDENCE",
+      "name": "Comparative evidence",
+      "description": "The review supports an evaluation of the product with a concrete first-hand comparison to another product, version, or prior product experience. An eligible comparator must be another reviewed-product alternative/version or prior experience with that kind of product, and a concrete comparison dimension must be supplied."
+    },
+    {
+      "id": "I",
+      "family_id": "AR_FILTER_EVIDENCE",
+      "name": "Use-context evidence",
+      "description": "The review supports an evaluation of the product with concrete first-hand observations of its performance or suitability in a clearly identified actual-use context. The actual-use context and the observed result must be connected. Generic crafting experience or a future serious-work plan is insufficient."
+    },
+    {
+      "id": "J",
+      "name": "firsthand_in_use_product_failure",
+      "family_id": "AR_FILTER_EVIDENCE",
+      "description": "The review reports that an intended product function actually fails during the reviewer's own use or attempted intended operation, and gives concrete first-hand operating observations supporting that functional failure."
+    },
+    {
+      "id": "K",
+      "name": "gift_purchase_or_intent",
+      "family_id": "AR_FILTER_PURCHASE_INTENT",
+      "description": "The reviewer states that they bought, obtained, or specifically intend to obtain the reviewed product to give it to another person as a gift."
+    },
+    {
+      "id": "L",
+      "name": "explicit_repurchase_disposition",
+      "family_id": "AR_FILTER_PURCHASE_INTENT",
+      "description": "The reviewer explicitly expresses their own willingness or unwillingness to buy the reviewed product again."
+    },
+    {
+      "id": "M",
+      "name": "price_value_judgment",
+      "family_id": "AR_FILTER_CONSUMER_JUDGMENT",
+      "description": "The reviewer judges the reviewed product's price or monetary value, including affordability, expensiveness, or whether its benefits justify its cost."
+    },
+    {
+      "id": "O",
+      "name": "aesthetic_appearance_judgment",
+      "family_id": "AR_FILTER_CONSUMER_JUDGMENT",
+      "description": "The reviewer expresses an aesthetic judgment about the reviewed product's color, pattern, shape, or overall visual appearance."
+    },
+    {
+      "id": "P",
+      "name": "prospective_buyer_selection_advice",
+      "family_id": "AR_FILTER_CONSUMER_JUDGMENT",
+      "description": "The reviewer gives prospective buyers an explicit or clearly implied product-selection recommendation conditioned on an identified buyer need, intended task, or user characteristic."
+    }
+  ],
+  "atom_implications": [
+    {
+      "child": "A",
+      "parent": "N"
+    },
+    {
+      "child": "B",
+      "parent": "N"
+    },
+    {
+      "child": "C",
+      "parent": "N"
+    },
+    {
+      "child": "D",
+      "parent": "N"
+    },
+    {
+      "child": "E",
+      "parent": "N"
+    },
+    {
+      "child": "G",
+      "parent": "F"
+    },
+    {
+      "child": "H",
+      "parent": "F"
+    },
+    {
+      "child": "I",
+      "parent": "F"
+    },
+    {
+      "child": "J",
+      "parent": "N"
+    },
+    {
+      "child": "J",
+      "parent": "F"
+    }
+  ],
+  "templates": [
+    {
+      "schema_version": 2,
+      "template_id": "F00",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_FULFILLMENT",
+      "operator_type": "sem_filter",
+      "name": "any_negative_review",
+      "description": "Select reviews describing a negative purchase experience.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "N",
+        "predicate": "The customer reports a problem, complaint, or disappointment with the product, order, delivery, seller, or service."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F01",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_FULFILLMENT",
+      "operator_type": "sem_filter",
+      "name": "any_fulfillment_issue",
+      "description": "Select reviews describing one of the controlled fulfillment issues.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "A or B or C or D or E",
+        "predicate": "The customer reports an ordered-versus-received item, variant or quantity mismatch, physical damage present on arrival, or a late or missing delivery."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F02",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_FULFILLMENT",
+      "operator_type": "sem_filter",
+      "name": "any_fulfillment_issue_paraphrase",
+      "description": "A paraphrase of the controlled fulfillment-issue predicate.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "A or B or C or D or E",
+        "predicate": "The order involved an item, version or count different from what was ordered or promised, a product physically damaged when received, or delivery that was late or never completed."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F03",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_FULFILLMENT",
+      "operator_type": "sem_filter",
+      "name": "wrong_item_or_quantity",
+      "description": "Select reviews reporting a wrong product or item count.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "A or B",
+        "predicate": "The delivered item type or quantity differed from what was ordered or promised."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F04",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_FULFILLMENT",
+      "operator_type": "sem_filter",
+      "name": "wrong_item_or_variant",
+      "description": "Select reviews reporting a wrong product or product variant.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "A or E",
+        "predicate": "The received product type or variant differed from the one ordered."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F05",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_FULFILLMENT",
+      "operator_type": "sem_filter",
+      "name": "incorrect_quantity",
+      "description": "Select reviews reporting an incorrect item count.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "B",
+        "predicate": "The delivered quantity of units or promised included pieces differed from what was ordered or promised."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F06",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_FULFILLMENT",
+      "operator_type": "sem_filter",
+      "name": "damaged_on_arrival",
+      "description": "Select reviews reporting arrival damage.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "C",
+        "predicate": "The review reports physical damage to the product when it arrived."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F07",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_FULFILLMENT",
+      "operator_type": "sem_filter",
+      "name": "incorrect_quantity_or_damage",
+      "description": "Select reviews reporting an incorrect item count or arrival damage.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "B or C",
+        "predicate": "The delivered quantity differed from what was ordered or promised, or the product had physical damage when it arrived."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F08",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_FULFILLMENT",
+      "operator_type": "sem_filter",
+      "name": "late_or_missing_delivery",
+      "description": "Select reviews reporting late delivery or non-delivery.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "D",
+        "predicate": "The review reports that the order arrived late or was not delivered."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F09",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_DELIVERY_SUCCESS",
+      "operator_type": "sem_filter",
+      "name": "timely_delivery_without_delivery_failure",
+      "description": "Select explicitly timely deliveries without any reported late or missing delivery.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "T",
+        "predicate": "The customer explicitly reports timely delivery, with no late or missing delivery described in the review."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F10",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_EVIDENCE",
+      "operator_type": "sem_filter",
+      "name": "evidence_grounded_review",
+      "description": "Select reviews grounded in concrete first-hand evidence.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "F",
+        "predicate": "The review supports an evaluation of the product with concrete observations from the reviewer's own use or direct observation of the product."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F11",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_EVIDENCE",
+      "operator_type": "sem_filter",
+      "name": "long_term_use_evidence",
+      "description": "Select reviews reporting experience over extended use.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "G",
+        "predicate": "The review supports an evaluation of the product with concrete first-hand observations of its performance or durability over sustained use."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F12",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_EVIDENCE",
+      "operator_type": "sem_filter",
+      "name": "comparative_evidence",
+      "description": "Select reviews containing a direct comparison.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "H",
+        "predicate": "The review supports an evaluation of the product with a concrete first-hand comparison to another product, version, or prior product experience."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F13",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_EVIDENCE",
+      "operator_type": "sem_filter",
+      "name": "specific_use_context",
+      "description": "Select reviews that describe a concrete use context.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "I",
+        "predicate": "The review supports an evaluation of the product with concrete first-hand observations of its performance or suitability in a clearly identified actual-use context."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F14",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_EVIDENCE",
+      "operator_type": "sem_filter",
+      "name": "long_term_or_comparative_evidence",
+      "description": "Select reviews grounded in long-term use or direct comparison.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "G or H",
+        "predicate": "The review supports an evaluation of the product with either concrete first-hand observations of its performance or durability over sustained use, or a concrete first-hand comparison to another product, version, or prior product experience."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F15",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_EVIDENCE",
+      "operator_type": "sem_filter",
+      "name": "comparative_or_contextual_evidence",
+      "description": "Select reviews grounded in comparison or a concrete use context.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "H or I",
+        "predicate": "The review supports an evaluation of the product with either a concrete first-hand comparison to another product, version, or prior product experience, or concrete first-hand observations of its performance or suitability in a clearly identified actual-use context."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F16",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "REVIEWS_RELATED_FILTERS",
+      "operator_type": "sem_filter",
+      "name": "evidence_grounded_negative_review",
+      "description": "Conjunction, disjunction, or difference of the unchanged source predicates.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "N and F",
+        "predicate": "Both of the following statements hold: (1) The customer reports a problem, complaint, or disappointment with the product, order, delivery, seller, or service. (2) The review supports an evaluation of the product with concrete observations from the reviewer's own use or direct observation of the product."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F17",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "REVIEWS_RELATED_FILTERS",
+      "operator_type": "sem_filter",
+      "name": "long_term_and_comparative_evidence",
+      "description": "Conjunction, disjunction, or difference of the unchanged source predicates.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "G and H",
+        "predicate": "Both of the following statements hold: (1) The review supports an evaluation of the product with concrete first-hand observations of its performance or durability over sustained use. (2) The review supports an evaluation of the product with a concrete first-hand comparison to another product, version, or prior product experience."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F18",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "REVIEWS_RELATED_FILTERS",
+      "operator_type": "sem_filter",
+      "name": "comparative_and_contextual_evidence",
+      "description": "Conjunction, disjunction, or difference of the unchanged source predicates.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "H and I",
+        "predicate": "Both of the following statements hold: (1) The review supports an evaluation of the product with a concrete first-hand comparison to another product, version, or prior product experience. (2) The review supports an evaluation of the product with concrete first-hand observations of its performance or suitability in a clearly identified actual-use context."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F19",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "REVIEWS_RELATED_FILTERS",
+      "operator_type": "sem_filter",
+      "name": "negative_review_without_firsthand_product_evidence",
+      "description": "Conjunction, disjunction, or difference of the unchanged source predicates.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "N and (not F)",
+        "predicate": "Both of the following statements hold: (1) The customer reports a problem, complaint, or disappointment with the product, order, delivery, seller, or service. (2) It is not the case that the review supports an evaluation of the product with concrete observations from the reviewer's own use or direct observation of the product."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F20",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "REVIEWS_RELATED_FILTERS",
+      "operator_type": "sem_filter",
+      "name": "fulfillment_issue_or_explicit_timely_delivery",
+      "description": "Conjunction, disjunction, or difference of the unchanged source predicates.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "(A or B or C or D or E) or T",
+        "predicate": "At least one of the following statements holds: (1) The customer reports an ordered-versus-received item, variant or quantity mismatch, physical damage present on arrival, or a late or missing delivery. (2) The customer explicitly reports timely delivery, with no late or missing delivery described in the review."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F21",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_EVIDENCE",
+      "operator_type": "sem_filter",
+      "name": "firsthand_in_use_product_failure",
+      "description": "The review reports that an intended product function actually fails during the reviewer's own use or attempted intended operation, and gives concrete first-hand operating observations supporting that functional failure.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "J",
+        "predicate": "The review reports that an intended product function actually fails during the reviewer's own use or attempted intended operation, and gives concrete first-hand operating observations supporting that functional failure."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F22",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_PURCHASE_INTENT",
+      "operator_type": "sem_filter",
+      "name": "gift_purchase_or_intent",
+      "description": "The reviewer states that they bought, obtained, or specifically intend to obtain the reviewed product to give it to another person as a gift.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "K",
+        "predicate": "The reviewer states that they bought, obtained, or specifically intend to obtain the reviewed product to give it to another person as a gift."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F23",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_PURCHASE_INTENT",
+      "operator_type": "sem_filter",
+      "name": "explicit_repurchase_disposition",
+      "description": "The reviewer explicitly expresses their own willingness or unwillingness to buy the reviewed product again.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "L",
+        "predicate": "The reviewer explicitly expresses their own willingness or unwillingness to buy the reviewed product again."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F24",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_CONSUMER_JUDGMENT",
+      "operator_type": "sem_filter",
+      "name": "price_value_judgment",
+      "description": "The reviewer judges the reviewed product's price or monetary value, including affordability, expensiveness, or whether its benefits justify its cost.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "M",
+        "predicate": "The reviewer judges the reviewed product's price or monetary value, including affordability, expensiveness, or whether its benefits justify its cost."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F25",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_CONSUMER_JUDGMENT",
+      "operator_type": "sem_filter",
+      "name": "aesthetic_appearance_judgment",
+      "description": "The reviewer expresses an aesthetic judgment about the reviewed product's color, pattern, shape, or overall visual appearance.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "O",
+        "predicate": "The reviewer expresses an aesthetic judgment about the reviewed product's color, pattern, shape, or overall visual appearance."
+      }
+    },
+    {
+      "schema_version": 2,
+      "template_id": "F26",
+      "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+      "family_id": "AR_FILTER_CONSUMER_JUDGMENT",
+      "operator_type": "sem_filter",
+      "name": "prospective_buyer_selection_advice",
+      "description": "The reviewer gives prospective buyers an explicit or clearly implied product-selection recommendation conditioned on an identified buyer need, intended task, or user characteristic.",
+      "inputs": [
+        {
+          "table": "reviews",
+          "fields": [
+            "review_title",
+            "review_text"
+          ]
+        }
+      ],
+      "semantic_spec": {
+        "expression": "P",
+        "predicate": "The reviewer gives prospective buyers an explicit or clearly implied product-selection recommendation conditioned on an identified buyer need, intended task, or user characteristic."
+      }
+    }
+  ],
+  "declared_relations": [
+    {
+      "source_template_id": "F08",
+      "relation_type": "exclusive",
+      "target_template_id": "F09",
+      "basis": "explicit_operational_definitions",
+      "rationale": "F08 requires an actual late/non-delivery report. F09 excludes any such report and additionally requires explicit timely receipt. They are disjoint, not exhaustive complements."
+    },
+    {
+      "source_template_id": "F16",
+      "target_template_id": "F00",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F16",
+      "target_template_id": "F10",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F17",
+      "target_template_id": "F11",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F17",
+      "target_template_id": "F12",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F18",
+      "target_template_id": "F12",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F18",
+      "target_template_id": "F13",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F19",
+      "target_template_id": "F00",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F19",
+      "target_template_id": "F10",
+      "relation_type": "exclusive",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F01",
+      "target_template_id": "F20",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F09",
+      "target_template_id": "F20",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F21",
+      "target_template_id": "F16",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F21",
+      "target_template_id": "F00",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F21",
+      "target_template_id": "F10",
+      "relation_type": "subset",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    },
+    {
+      "source_template_id": "F16",
+      "target_template_id": "F19",
+      "relation_type": "exclusive",
+      "basis": "explicit_operational_definitions_and_strong_kleene_expression",
+      "rationale": "The declared atom definitions and Boolean connective establish this relation; no observed non-overlap is used."
+    }
+  ],
+  "atom_exclusions": [
+    {
+      "left": "D",
+      "right": "T",
+      "basis": "Explicit late/non-delivery versus timely receipt without such a report."
+    }
+  ]
+}

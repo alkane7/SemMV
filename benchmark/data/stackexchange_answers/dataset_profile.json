@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "profile_id": "stackexchange_ai_3k_answers_f04_f25_full_v4_mutable",
+  "dataset_id": "stackexchange_ai_3k_answers_f04_f25_full_v4",
+  "display_name": "Stack Exchange Answers (9 filters, full labels, reviewed)",
+  "table": "answers",
+  "source": {
+    "format": "csv",
+    "path": "answers.csv"
+  },
+  "field_types": {
+    "answer_id": "integer",
+    "question_id": "integer",
+    "body_html": "string",
+    "body_text": "string",
+    "creation_date": "datetime_utc",
+    "last_activity_date": "datetime_utc",
+    "last_edit_date": "datetime_utc",
+    "score": "integer",
+    "owner_user_id": "integer",
+    "link": "string",
+    "content_license": "string"
+  },
+  "primary_key": "answer_id",
+  "timestamp_field": "creation_date",
+  "nullable_fields": [
+    "last_edit_date",
+    "owner_user_id"
+  ],
+  "immutable_fields": [
+    "answer_id",
+    "question_id",
+    "body_html",
+    "last_activity_date",
+    "last_edit_date",
+    "owner_user_id",
+    "link",
+    "content_license"
+  ],
+  "update_groups": {
+    "semantic_text": {
+      "field_sets": [
+        [
+          "body_text"
+        ]
+      ]
+    },
+    "traditional": {
+      "field_sets": [
+        [
+          "score"
+        ],
+        [
+          "creation_date"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "profile_id": "stackexchange_ai_3k_comments_f07_f28_full_v4_mutable",
+  "dataset_id": "stackexchange_ai_3k_comments_f07_f28_full_v4",
+  "display_name": "Stack Exchange Comments (9 filters, full labels, reviewed)",
+  "table": "comments",
+  "source": {
+    "format": "csv",
+    "path": "comments.csv"
+  },
+  "field_types": {
+    "comment_id": "integer",
+    "post_id": "integer",
+    "post_type": "string",
+    "body_html": "string",
+    "body_text": "string",
+    "creation_date": "datetime_utc",
+    "score": "integer",
+    "edited": "boolean",
+    "owner_user_id": "integer",
+    "reply_to_user_id": "integer",
+    "link": "string",
+    "content_license": "string"
+  },
+  "primary_key": "comment_id",
+  "timestamp_field": "creation_date",
+  "nullable_fields": [
+    "owner_user_id",
+    "reply_to_user_id"
+  ],
+  "immutable_fields": [
+    "comment_id",
+    "post_id",
+    "post_type",
+    "body_html",
+    "edited",
+    "owner_user_id",
+    "reply_to_user_id",
+    "link",
+    "content_license"
+  ],
+  "update_groups": {
+    "semantic_text": {
+      "field_sets": [
+        [
+          "body_text"
+        ]
+      ]
+    },
+    "traditional": {
+      "field_sets": [
+        [
+          "score"
+        ],
+        [
+          "creation_date"
+        ]
+      ]
+    }
+  }
+}

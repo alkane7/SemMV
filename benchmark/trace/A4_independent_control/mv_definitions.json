@@ -1,0 +1,151 @@
+{
+  "configuration": "discussed_optional_history_candidates",
+  "materialization_required": false,
+  "counts_as_of": "source_history_query",
+  "candidates": [
+    {
+      "mv_id": "A4_1",
+      "trace_id": "A4",
+      "source_history_step": 19,
+      "source_event_id": "E000019",
+      "source_true_rows": 116,
+      "source_uncertain_rows": 0,
+      "source_candidate_rows": 2416,
+      "query": {
+        "event_id": "E000019",
+        "query_instance_id": "H.stackexchange_questions.Q000003",
+        "query_signature": "7cd0d11c41962180840ed00e",
+        "workload_stage": "history",
+        "table_key": "stackexchange_questions",
+        "dataset_id": "stackexchange_ai_3k_questions_f00_f22_full_v4",
+        "source_table": "questions",
+        "primary_key": "question_id",
+        "template_id": "F21",
+        "template_key": "stackexchange_questions.F21",
+        "input_fields": [
+          "title",
+          "body_text"
+        ],
+        "semantic_expression": "L",
+        "predicate": "Computational time or memory cost, compute hardware capacity, or a computational-resource availability constraint is a substantive analysis focus or condition of the question.",
+        "traditional_conditions": [],
+        "parameters": {}
+      }
+    },
+    {
+      "mv_id": "A4_2",
+      "trace_id": "A4",
+      "source_history_step": 16,
+      "source_event_id": "E000016",
+      "source_true_rows": 62,
+      "source_uncertain_rows": 0,
+      "source_candidate_rows": 2400,
+      "query": {
+        "event_id": "E000016",
+        "query_instance_id": "H.pubmed.Q000003",
+        "query_signature": "81dcf1d34f4970d0a3fdd5fa",
+        "workload_stage": "history",
+        "table_key": "pubmed",
+        "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+        "source_table": "articles",
+        "primary_key": "pmid",
+        "template_id": "F26",
+        "template_key": "pubmed.F26",
+        "input_fields": [
+          "title",
+          "abstract"
+        ],
+        "semantic_expression": "O",
+        "predicate": "Older adults or geriatric human populations are a principal population or substantive discussion focus of the article.",
+        "traditional_conditions": [],
+        "parameters": {}
+      }
+    },
+    {
+      "mv_id": "A4_3",
+      "trace_id": "A4",
+      "source_history_step": 15,
+      "source_event_id": "E000015",
+      "source_true_rows": 172,
+      "source_uncertain_rows": 1,
+      "source_candidate_rows": 2727,
+      "query": {
+        "event_id": "E000015",
+        "query_instance_id": "H.stackexchange_answers.Q000002",
+        "query_signature": "86d71a0f313f3fc88aca8834",
+        "workload_stage": "history",
+        "table_key": "stackexchange_answers",
+        "dataset_id": "stackexchange_ai_3k_answers_f04_f25_full_v4",
+        "source_table": "answers",
+        "primary_key": "answer_id",
+        "template_id": "F24",
+        "template_key": "stackexchange_answers.F24",
+        "input_fields": [
+          "body_text"
+        ],
+        "semantic_expression": "O",
+        "predicate": "The answer explicitly reports the author's own completed implementation, test, practical use, or direct observation, together with an identifiable task, behavior, or observed outcome.",
+        "traditional_conditions": [],
+        "parameters": {}
+      }
+    },
+    {
+      "mv_id": "A4_4",
+      "trace_id": "A4",
+      "source_history_step": 13,
+      "source_event_id": "E000013",
+      "source_true_rows": 147,
+      "source_uncertain_rows": 2,
+      "source_candidate_rows": 2594,
+      "query": {
+        "event_id": "E000013",
+        "query_instance_id": "H.reviews.Q000003",
+        "query_signature": "7b4b2accffc40d122eb6e534",
+        "workload_stage": "history",
+        "table_key": "reviews",
+        "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+        "source_table": "reviews",
+        "primary_key": "review_id",
+        "template_id": "F23",
+        "template_key": "reviews.F23",
+        "input_fields": [
+          "review_title",
+          "review_text"
+        ],
+        "semantic_expression": "L",
+        "predicate": "The reviewer explicitly expresses their own willingness or unwillingness to buy the reviewed product again.",
+        "traditional_conditions": [],
+        "parameters": {}
+      }
+    },
+    {
+      "mv_id": "A4_5",
+      "trace_id": "A4",
+      "source_history_step": 12,
+      "source_event_id": "E000012",
+      "source_true_rows": 51,
+      "source_uncertain_rows": 0,
+      "source_candidate_rows": 2416,
+      "query": {
+        "event_id": "E000012",
+        "query_instance_id": "H.stackexchange_questions.Q000002",
+        "query_signature": "13fc27d54540118cbdf572a0",
+        "workload_stage": "history",
+        "table_key": "stackexchange_questions",
+        "dataset_id": "stackexchange_ai_3k_questions_f00_f22_full_v4",
+        "source_table": "questions",
+        "primary_key": "question_id",
+        "template_id": "F19",
+        "template_key": "stackexchange_questions.F19",
+        "input_fields": [
+          "title",
+          "body_text"
+        ],
+        "semantic_expression": "J",
+        "predicate": "The question centrally concerns obtaining or accessing training/evaluation data, producing or checking annotations, or permission to use such data.",
+        "traditional_conditions": [],
+        "parameters": {}
+      }
+    }
+  ]
+}

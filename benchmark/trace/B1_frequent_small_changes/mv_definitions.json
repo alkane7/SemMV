@@ -1,0 +1,180 @@
+{
+  "configuration": "discussed_optional_history_candidates",
+  "materialization_required": false,
+  "counts_as_of": "source_history_query",
+  "candidates": [
+    {
+      "mv_id": "B1_1",
+      "trace_id": "B1",
+      "source_history_step": 1,
+      "source_event_id": "E000001",
+      "source_true_rows": 558,
+      "source_uncertain_rows": 0,
+      "source_candidate_rows": 2544,
+      "query": {
+        "event_id": "E000001",
+        "query_instance_id": "H.reviews.Q000001",
+        "query_signature": "fcc346232f0551b078010575",
+        "workload_stage": "history",
+        "table_key": "reviews",
+        "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+        "source_table": "reviews",
+        "primary_key": "review_id",
+        "template_id": "F00",
+        "template_key": "reviews.F00",
+        "input_fields": [
+          "review_title",
+          "review_text"
+        ],
+        "semantic_expression": "N",
+        "predicate": "The customer reports a problem, complaint, or disappointment with the product, order, delivery, seller, or service.",
+        "traditional_conditions": [],
+        "parameters": {}
+      }
+    },
+    {
+      "mv_id": "B1_2",
+      "trace_id": "B1",
+      "source_history_step": 23,
+      "source_event_id": "E000023",
+      "source_true_rows": 1351,
+      "source_uncertain_rows": 17,
+      "source_candidate_rows": 2553,
+      "query": {
+        "event_id": "E000023",
+        "query_instance_id": "H.reviews.Q000006",
+        "query_signature": "5deb4c95f527214ccf769d98",
+        "workload_stage": "history",
+        "table_key": "reviews",
+        "dataset_id": "amazon_reviews_3180_f00_f26_full_v4",
+        "source_table": "reviews",
+        "primary_key": "review_id",
+        "template_id": "F10",
+        "template_key": "reviews.F10",
+        "input_fields": [
+          "review_title",
+          "review_text"
+        ],
+        "semantic_expression": "F",
+        "predicate": "The review supports an evaluation of the product with concrete observations from the reviewer's own use or direct observation of the product.",
+        "traditional_conditions": [],
+        "parameters": {}
+      }
+    },
+    {
+      "mv_id": "B1_3",
+      "trace_id": "B1",
+      "source_history_step": 21,
+      "source_event_id": "E000021",
+      "source_true_rows": 2021,
+      "source_uncertain_rows": 1,
+      "source_candidate_rows": 2401,
+      "query": {
+        "event_id": "E000021",
+        "query_instance_id": "H.pubmed.Q000004",
+        "query_signature": "cc0c8cf86f7b8cdb4a695cdb",
+        "workload_stage": "history",
+        "table_key": "pubmed",
+        "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+        "source_table": "articles",
+        "primary_key": "pmid",
+        "template_id": "F00",
+        "template_key": "pubmed.F00",
+        "input_fields": [
+          "title",
+          "abstract"
+        ],
+        "semantic_expression": "N",
+        "predicate": "The article reports original empirical biomedical findings from observed or experimentally generated data, including original secondary analyses, rather than an evidence synthesis alone.",
+        "traditional_conditions": [],
+        "parameters": {}
+      }
+    },
+    {
+      "mv_id": "B1_4",
+      "trace_id": "B1",
+      "source_history_step": 8,
+      "source_event_id": "E000008",
+      "source_true_rows": 1503,
+      "source_uncertain_rows": 3,
+      "source_candidate_rows": 2400,
+      "query": {
+        "event_id": "E000008",
+        "query_instance_id": "H.pubmed.Q000002",
+        "query_signature": "47ad72b9d4dcedfa95423c69",
+        "workload_stage": "history",
+        "table_key": "pubmed",
+        "dataset_id": "pubmed_mesh_3k_f00_f29_full_v4",
+        "source_table": "articles",
+        "primary_key": "pmid",
+        "template_id": "F09",
+        "template_key": "pubmed.F09",
+        "input_fields": [
+          "title",
+          "abstract"
+        ],
+        "semantic_expression": "Q",
+        "predicate": "The article reports or synthesizes human clinical evidence relevant to decisions about treatment, prevention, safety, diagnosis, prognosis, or monitoring.",
+        "traditional_conditions": [],
+        "parameters": {}
+      }
+    },
+    {
+      "mv_id": "B1_5",
+      "trace_id": "B1",
+      "source_history_step": 6,
+      "source_event_id": "E000006",
+      "source_true_rows": 308,
+      "source_uncertain_rows": 2,
+      "source_candidate_rows": 5916,
+      "query": {
+        "event_id": "E000006",
+        "query_instance_id": "H.stackexchange_comments.Q000001",
+        "query_signature": "4541aa2261f2d22ef3aae3ce",
+        "workload_stage": "history",
+        "table_key": "stackexchange_comments",
+        "dataset_id": "stackexchange_ai_3k_comments_f07_f28_full_v4",
+        "source_table": "comments",
+        "primary_key": "comment_id",
+        "template_id": "F10",
+        "template_key": "stackexchange_comments.F10",
+        "input_fields": [
+          "body_text"
+        ],
+        "semantic_expression": "G",
+        "predicate": "The comment exclusively concerns site administration or post management, such as voting, answer acceptance, tagging, formatting, duplicate handling, closure, or migration, and makes no substantive subject-matter request or contribution.",
+        "traditional_conditions": [],
+        "parameters": {}
+      }
+    },
+    {
+      "mv_id": "B1_7",
+      "trace_id": "B1",
+      "source_history_step": 24,
+      "source_event_id": "E000024",
+      "source_true_rows": 1381,
+      "source_uncertain_rows": 2,
+      "source_candidate_rows": 2402,
+      "query": {
+        "event_id": "E000024",
+        "query_instance_id": "H.stackexchange_questions.Q000002",
+        "query_signature": "4d19ad327a0fe50116f6a12a",
+        "workload_stage": "history",
+        "table_key": "stackexchange_questions",
+        "dataset_id": "stackexchange_ai_3k_questions_f00_f22_full_v4",
+        "source_table": "questions",
+        "primary_key": "question_id",
+        "template_id": "F00",
+        "template_key": "stackexchange_questions.F00",
+        "input_fields": [
+          "title",
+          "body_text"
+        ],
+        "semantic_expression": "A",
+        "predicate": "The question requests a definition, a conceptual or mathematical explanation (including a proof or derivation), or an explanation of why a subject-matter phenomenon occurs.",
+        "traditional_conditions": [],
+        "parameters": {}
+      }
+    }
+  ]
+}
